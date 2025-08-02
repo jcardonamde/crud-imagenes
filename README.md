@@ -11,6 +11,13 @@ Una aplicación web completa desarrollada en Laravel que implementa un CRUD (Cre
 - 🎨 **UI/UX**: Diseño atractivo con preview de imágenes
 - 🛡️ **Validación**: Validación del lado servidor y cliente
 
+🎥 Demostración
+
+Puedes ver una demostración del funcionamiento del proyecto en el siguiente enlace:
+👉 [Visita el proyecto CRUD Imágenes](https://www.youtube.com/watch?v=mc_2x7biv9E)
+
+<br>
+
 ## 📋 Requisitos
 
 - PHP 8.0 o superior
